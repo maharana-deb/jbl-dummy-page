@@ -57,5 +57,24 @@
         2026 JBL Test Page — Pronix Internal Testing
     </footer>
 
+    <script src="./kore-web-sdk-umd-chat.min.js"></script>
+    <script>
+        var chatConfig = KoreChatSDK.chatConfig;
+        var chatWindow = KoreChatSDK.chatWindow;
+        var chatWindowInstance = new chatWindow();
+        var botOptions = chatConfig.botOptions;
+
+        botOptions.userIdentity = 'debashishm@pronixinc.com';
+        botOptions.botInfo      = { 
+            name: "Test Bot", 
+            "_id": "st-8b99344a-033d-58f2-946b-008e2c6f92e4" 
+        };
+        botOptions.clientId     = 'cs-c34a2a55-d33c-5a87-b3a6-1975790af5f8';
+        botOptions.clientSecret = 'oZpyjOUilGZRPhHtPJ4lO+2Uht9okfN1H85R/IupxWU=';
+        botOptions.koreAPIUrl   = 'https://bots.kore.ai/';
+
+        chatWindowInstance.show(chatConfig);
+    </script>
+
 </body>
 </html>
